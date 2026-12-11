@@ -1,12 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <rect width="512" height="512" rx="112" fill="#0b0f17"/>
-  <g fill="none" stroke-linecap="round" stroke-width="36">
-    <line x1="76" y1="208" x2="76" y2="304" stroke="#7dd3fc"/>
-    <line x1="136" y1="176" x2="136" y2="336" stroke="#38bdf8"/>
-    <line x1="196" y1="144" x2="196" y2="368" stroke="#7dd3fc"/>
-    <line x1="256" y1="184" x2="256" y2="328" stroke="#38bdf8"/>
-    <line x1="316" y1="144" x2="316" y2="368" stroke="#7dd3fc"/>
-    <line x1="376" y1="176" x2="376" y2="336" stroke="#38bdf8"/>
-    <line x1="436" y1="208" x2="436" y2="304" stroke="#7dd3fc"/>
+  <!-- salon scissors: gold blades -->
+  <polygon points="270,275 72,62 242,297" fill="#e8c15a"/>
+  <polygon points="270,297 440,62 242,275" fill="#d4af37"/>
+  <line x1="256" y1="286" x2="72" y2="62" stroke="#7dd3fc" stroke-width="6" stroke-linecap="round"/>
+  <!-- handles -->
+  <line x1="256" y1="286" x2="197" y2="410" stroke="#e8c15a" stroke-width="14" stroke-linecap="round"/>
+  <line x1="256" y1="286" x2="315" y2="410" stroke="#e8c15a" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="197" cy="410" r="38" fill="none" stroke="#e8c15a" stroke-width="14"/>
+  <circle cx="315" cy="410" r="38" fill="none" stroke="#e8c15a" stroke-width="14"/>
+  <circle cx="256" cy="286" r="11" fill="#7dd3fc"/>
+  <!-- salon comb: teal, right side -->
+  <rect x="410" y="205" width="28" height="214" rx="10" fill="#38bdf8"/>
+  <g stroke="#38bdf8" stroke-width="8" stroke-linecap="round">
+    <line x1="410" y1="220" x2="384" y2="220"/>
+    <line x1="410" y1="250" x2="384" y2="250"/>
+    <line x1="410" y1="280" x2="384" y2="280"/>
+    <line x1="410" y1="310" x2="384" y2="310"/>
+    <line x1="410" y1="340" x2="384" y2="340"/>
+    <line x1="410" y1="370" x2="384" y2="370"/>
+    <line x1="410" y1="400" x2="384" y2="400"/>
   </g>
+  <!-- sparkles -->
+  <circle cx="62" cy="174" r="6" fill="#7dd3fc"/>
+  <circle cx="358" cy="42" r="5" fill="#7dd3fc"/>
 </svg>
