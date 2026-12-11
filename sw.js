@@ -3,7 +3,7 @@
  * whole app. Network-first so the installed app never serves a stale
  * studio; generating audio still needs the network and the user's own
  * Gemini key. Gemini API calls are cross-origin and are never cached. */
-const CACHE = "dialog-studio-v1";
+const CACHE = "dialog-studio-v2";
 const SHELL_URLS = [
   "./",
   "./index.html",

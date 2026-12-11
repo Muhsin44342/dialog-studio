@@ -11,8 +11,10 @@
     <!-- PWA: installable as a standalone app on the phone home screen.
          The manifest, icons and service worker are real files at the site
          root next to this page (manifest.webmanifest, icon-*.png, sw.js);
-         start_url/scope point at this directory ("./"). A data: manifest
-         is NOT used: Chrome refuses data:/blob: manifests for install. -->
+         manifest id/start_url/scope are the full canonical site URL
+         (https://muhsin44342.github.io/dialog-studio/) so the installed
+         app identity never changes. A data: manifest is NOT used:
+         Chrome refuses data:/blob: manifests for install. -->
     <meta name="theme-color" content="#0b0f17" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
