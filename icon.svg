@@ -1,27 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#0b0f17"/>
-  <!-- salon scissors: gold blades -->
-  <polygon points="270,275 72,62 242,297" fill="#e8c15a"/>
-  <polygon points="270,297 440,62 242,275" fill="#d4af37"/>
-  <line x1="256" y1="286" x2="72" y2="62" stroke="#7dd3fc" stroke-width="6" stroke-linecap="round"/>
-  <!-- handles -->
-  <line x1="256" y1="286" x2="197" y2="410" stroke="#e8c15a" stroke-width="14" stroke-linecap="round"/>
-  <line x1="256" y1="286" x2="315" y2="410" stroke="#e8c15a" stroke-width="14" stroke-linecap="round"/>
-  <circle cx="197" cy="410" r="38" fill="none" stroke="#e8c15a" stroke-width="14"/>
-  <circle cx="315" cy="410" r="38" fill="none" stroke="#e8c15a" stroke-width="14"/>
-  <circle cx="256" cy="286" r="11" fill="#7dd3fc"/>
-  <!-- salon comb: teal, right side -->
-  <rect x="410" y="205" width="28" height="214" rx="10" fill="#38bdf8"/>
-  <g stroke="#38bdf8" stroke-width="8" stroke-linecap="round">
-    <line x1="410" y1="220" x2="384" y2="220"/>
-    <line x1="410" y1="250" x2="384" y2="250"/>
-    <line x1="410" y1="280" x2="384" y2="280"/>
-    <line x1="410" y1="310" x2="384" y2="310"/>
-    <line x1="410" y1="340" x2="384" y2="340"/>
-    <line x1="410" y1="370" x2="384" y2="370"/>
-    <line x1="410" y1="400" x2="384" y2="400"/>
+  <rect width="512" height="512" rx="92" fill="#0b0f17"/>
+  <path d="M256 108a86 86 0 0 1 86 86v96a86 86 0 0 1-172 0v-96a86 86 0 0 1 86-86z" fill="#d4af37"/>
+  <path d="M256 108a86 86 0 0 1 86 86v96a86 86 0 0 1-43 74V108h-43z" fill="#f0cd5a" opacity="0.55"/>
+  <g stroke="#f0cd5a" stroke-width="10" stroke-linecap="round">
+    <line x1="196" y1="194" x2="316" y2="194"/>
+    <line x1="182" y1="242" x2="330" y2="242"/>
+    <line x1="196" y1="290" x2="316" y2="290"/>
+    <line x1="224" y1="142" x2="224" y2="342"/>
+    <line x1="256" y1="128" x2="256" y2="356"/>
+    <line x1="288" y1="142" x2="288" y2="342"/>
   </g>
-  <!-- sparkles -->
-  <circle cx="62" cy="174" r="6" fill="#7dd3fc"/>
-  <circle cx="358" cy="42" r="5" fill="#7dd3fc"/>
+  <path d="M148 300 A108 108 0 0 1 364 300" fill="none" stroke="#38bdf8" stroke-width="16" stroke-linecap="round"/>
+  <rect x="196" y="404" width="120" height="20" rx="10" fill="#38bdf8"/>
+  <circle cx="392" cy="96" r="14" fill="#ef4444"/>
 </svg>
